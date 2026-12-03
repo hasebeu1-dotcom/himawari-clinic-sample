@@ -119,6 +119,50 @@ nav.main a:hover::after{transform:scaleX(1)}
 .txt{font-size:14px;color:var(--ink-2);line-height:1.65}
 .txt b{color:var(--ink);font-size:15px}
 
+/* LP banner */
+.lp-banner-wrap{max-width:1180px;margin:22px auto 0;padding:0 24px;position:relative;z-index:3}
+.lp-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;background:#1d6fb8;color:#fff;border-radius:16px;padding:26px 30px;box-shadow:var(--shadow);text-decoration:none}
+.lp-banner:hover{background:#175c99}
+.lp-banner-text{display:flex;flex-direction:column;gap:4px;min-width:0}
+.lp-banner-label{font-size:13px;font-weight:700;letter-spacing:.14em;opacity:.92}
+.lp-banner-title{font-family:var(--serif);font-size:clamp(20px,2.6vw,26px);font-weight:800;line-height:1.45;letter-spacing:.02em}
+.lp-banner-sub{font-size:14.5px;line-height:1.7;opacity:.95}
+.lp-banner-btn{flex-shrink:0;background:#fff;color:#14507f;font-weight:800;font-size:15.5px;padding:14px 24px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+@media (max-width:900px){
+.lp-banner-wrap{padding:0 18px;margin-top:18px}
+.lp-banner{flex-direction:column;align-items:flex-start;padding:22px 20px;gap:16px}
+.lp-banner-btn{width:100%;text-align:center}
+}
+@media (prefers-color-scheme: dark){
+.lp-banner{color:#fff}
+.lp-banner-btn{color:#14507f}
+}
+
+/* recruit banner */
+.recruit-banner-wrap{max-width:1180px;margin:14px auto 0;padding:0 24px;position:relative;z-index:3}
+.recruit-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--card);color:var(--ink);border:2px solid #2e9e63;border-radius:16px;padding:24px 30px;box-shadow:var(--shadow-sm);text-decoration:none}
+.recruit-banner:hover{border-color:#1e7a49;background:#eef8f2}
+.recruit-banner-main{display:flex;align-items:center;gap:20px;min-width:0}
+.recruit-banner-ic{width:56px;height:56px;border-radius:50%;background:#e4f4ec;display:grid;place-items:center;flex-shrink:0}
+.recruit-banner-ic svg{width:28px;height:28px;stroke:#2e9e63}
+.recruit-banner-text{display:flex;flex-direction:column;gap:4px;min-width:0}
+.recruit-banner-label{font-size:13px;font-weight:700;letter-spacing:.14em;color:#1e7a49}
+.recruit-banner-title{font-family:var(--serif);font-size:clamp(20px,2.6vw,26px);font-weight:800;line-height:1.45;letter-spacing:.02em}
+.recruit-banner-sub{font-size:14.5px;line-height:1.7;color:var(--ink-2)}
+.recruit-banner-btn{flex-shrink:0;background:#1e7a49;color:#fff;font-weight:800;font-size:15.5px;padding:14px 24px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(30,122,73,.3)}
+@media (max-width:900px){
+.recruit-banner-wrap{padding:0 18px;margin-top:12px}
+.recruit-banner{flex-direction:column;align-items:flex-start;padding:22px 20px;gap:16px}
+.recruit-banner-btn{width:100%;text-align:center}
+}
+@media (prefers-color-scheme: dark){
+.recruit-banner:hover{background:#1d2b21}
+.recruit-banner-ic{background:#17392a}
+.recruit-banner-ic svg{stroke:#6fd598}
+.recruit-banner-label{color:#6fd598}
+.recruit-banner-btn{color:#fff}
+}
+
 /* quick strip */
 .quick{max-width:1180px;margin:8px auto 0;padding:0 24px;position:relative;z-index:3}
 .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -373,6 +417,35 @@ body{padding-bottom:72px}
 </div>
 </div>
 </div>
+</div>
+
+<!-- LP BANNER -->
+<div class="lp-banner-wrap">
+<a class="lp-banner" href="lp.html" aria-label="訪問診療のご相談ページへ">
+<div class="lp-banner-text">
+<span class="lp-banner-label">訪問診療のご案内 ／ LPページ</span>
+<span class="lp-banner-title">通院が難しくなったら｜訪問診療のご相談はこちら</span>
+<span class="lp-banner-sub">月2回の定期訪問と24時間の電話相談で、ご自宅での療養を支えます。ご家族だけのご相談も歓迎します。</span>
+</div>
+<span class="lp-banner-btn">相談ページを見る →</span>
+</a>
+</div>
+
+<!-- RECRUIT BANNER -->
+<div class="recruit-banner-wrap">
+<a class="recruit-banner" href="recruit.html" aria-label="訪問看護師の募集ページへ">
+<div class="recruit-banner-main">
+<span class="recruit-banner-ic" aria-hidden="true">
+<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6a5.5 5.5 0 0 0-9.8-3.4L12 6.2l1-1a5.5 5.5 0 1 1-9.8 3.4L12 17z" transform="scale(.92) translate(1,1)"/><path d="M4 15h4l2-4 3 7 2-3h5"/></svg>
+</span>
+<div class="recruit-banner-text">
+<span class="recruit-banner-label">採用情報 ／ 募集LPページ</span>
+<span class="recruit-banner-title">訪問看護師 募集中｜夜勤なし・見学だけでもOK</span>
+<span class="recruit-banner-sub">日勤のみ・直行直帰OK。ブランクのある方、子育て中の方も歓迎します。まずは同行見学からどうぞ。</span>
+</div>
+</div>
+<span class="recruit-banner-btn">募集ページを見る →</span>
+</a>
 </div>
 
 <!-- QUICK -->
